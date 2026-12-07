@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CyberGuard AI | Password Security</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+
+        <header class="dashboard-header">
+
+            <div class="brand">
+                <div class="brand-icon">⬡</div>
+
+                <div>
+                    <h2>CYBERGUARD <span>AI</span></h2>
+                    <p>INTELLIGENT PASSWORD SECURITY</p>
+                </div>
+            </div>
+
+            <div class="system-status">
+                <span class="status-dot"></span>
+                AI SYSTEM ACTIVE
+            </div>
+
+        </header>
+
+
+        <!-- MAIN DASHBOARD -->
+
+        <main class="dashboard">
+
+            <!-- LEFT SIDE -->
+
+            <section class="main-panel">
+
+                <div class="section-tag">
+                    <span>◈</span> SECURITY ANALYSIS ENGINE
+                </div>
+
+                <h1>
+                    PASSWORD
+                    <span>STRENGTH ANALYZER</span>
+                </h1>
+
+                <p class="subtitle">
+                    Advanced password evaluation powered by
+                    Artificial Intelligence and Machine Learning.
+                </p>
+
+
+                <!-- ANALYZER FORM -->
+
+                <div class="card">
+
+                    <div class="card-header">
+                        <h2>⌑ Password Scanner</h2>
+                        <span class="live-tag">LIVE ANALYSIS</span>
+                    </div>
+
+                    <form id="passwordForm">
+
+                        <label for="password">
+                            ENTER YOUR PASSWORD
+                        </label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter password to analyze..."
+                            required
+                        >
+
+                        <label for="category">
+                            PASSWORD CATEGORY
+                        </label>
+
+                        <select id="category" required>
+
+                            <option value="">Choose Category</option>
+                            <option value="animal">Animal</option>
+                            <option value="cool-macho">Cool Macho</option>
+                            <option value="fluffy">Fluffy</option>
+                            <option value="food">Food</option>
+                            <option value="name">Name</option>
+                            <option value="nerdy-pop">Nerdy Pop</option>
+                            <option value="password-related">Password Related</option>
+                            <option value="rebellious-rude">Rebellious Rude</option>
+                            <option value="simple-alphanumeric">Simple Alphanumeric</option>
+                            <option value="sport">Sport</option>
+
+                        </select>
+
+                        <button type="submit" id="analyzeBtn">
+                            <span>◈</span>
+                            ANALYZE PASSWORD
+                            <span>→</span>
+                        </button>
+
+                    </form>
+
+                    <p id="errorMessage" class="error"></p>
+
+                </div>
+
+
+                <!-- ANALYSIS RESULT -->
+
+                <div id="result" class="result hidden">
+
+                    <div class="card-header">
+                        <h2>◈ Analysis Result</h2>
+                        <span class="live-tag">COMPLETED</span>
+                    </div>
+
+                    <div class="result-content">
+
+                        <div class="strength-circle" id="strengthCircle">
+
+                            <div class="circle-inner">
+
+                                <span id="strengthPercent">--%</span>
+
+                                <small>STRENGTH</small>
+
+                            </div>
+
+                        </div>
+
+                        <div class="result-details">
+
+                            <p>Predicted Strength</p>
+
+                            <span id="strengthValue">0</span>
+
+                            <h3 id="strengthMessage"></h3>
+
+                            <small>ML MODEL PREDICTION</small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- RIGHT SIDE -->
+
+            <aside class="side-panel">
+
+                <!-- AI MODEL STATUS -->
+
+                <div class="info-card">
+
+                    <div class="info-title">
+                        <span>◈</span>
+                        AI MODEL STATUS
+                    </div>
+
+                    <div class="model-status">
+                        <span class="status-dot"></span>
+                        MODEL CONNECTED
+                    </div>
+
+                    <p>Algorithm</p>
+                    <h3>Linear Regression</h3>
+
+                    <p>Model Performance</p>
+                    <h3>R² = 86.92%</h3>
+
+                    <p>Prediction Engine</p>
+                    <h3>Active</h3>
+
+                </div>
+
+
+                <!-- MATHEMATICAL MODEL -->
+
+                <div class="info-card math-card">
+
+                    <div class="info-title">
+                        <span>∑</span>
+                        MATHEMATICAL ENGINE
+                    </div>
+
+                    <p class="math-label">LINEAR REGRESSION</p>
+
+                    <div class="equation">
+                        ŷ = β₀ + β₁X₁ + β₂X₂ + ...
+                    </div>
+
+                    <div class="divider"></div>
+
+                    <p class="math-label">PASSWORD ENTROPY</p>
+
+                    <div class="equation">
+                        H = L × log₂(N)
+                    </div>
+
+                    <div class="divider"></div>
+
+                    <p class="math-label">FEATURE ANALYSIS</p>
+
+                    <div class="equation">
+                        X = [Length, Diversity, Entropy]
+                    </div>
+
+                </div>
+
+
+                <!-- ANALYSIS PIPELINE -->
+
+                <div class="info-card pipeline-card">
+
+                    <div class="info-title">
+                        <span>⌘</span>
+                        ANALYSIS PIPELINE
+                    </div>
+
+                    <div class="pipeline-step">
+                        <span class="step-number">01</span>
+                        <div>
+                            <h4>Input Processing</h4>
+                            <small>Password Input</small>
+                        </div>
+                    </div>
+
+                    <div class="pipeline-line"></div>
+
+                    <div class="pipeline-step">
+                        <span class="step-number">02</span>
+                        <div>
+                            <h4>Feature Engineering</h4>
+                            <small>Extract Features</small>
+                        </div>
+                    </div>
+
+                    <div class="pipeline-line"></div>
+
+                    <div class="pipeline-step">
+                        <span class="step-number">03</span>
+                        <div>
+                            <h4>ML Prediction</h4>
+                            <small>Linear Regression</small>
+                        </div>
+                    </div>
+
+                    <div class="pipeline-line"></div>
+
+                    <div class="pipeline-step">
+                        <span class="step-number">04</span>
+                        <div>
+                            <h4>Security Evaluation</h4>
+                            <small>Strength Assessment</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </main>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <p>
+                CYBERGUARD AI © 2026
+                <span>|</span>
+                MACHINE LEARNING SECURITY SYSTEM
+            </p>
+
+            <p class="footer-status">
+                SYSTEM OPERATIONAL ●
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
